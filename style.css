@@ -1,0 +1,316 @@
+
+/* =========================================
+   ASNA TOWER LAUNCHER
+   STYLE CSS - LUAHUB
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --red: #ff3030;
+    --red-dark: #b90000;
+    --black: #090909;
+    --panel: #151515;
+    --panel-light: #202020;
+    --white: #ffffff;
+    --gray: #aaaaaa;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--black);
+    color: var(--white);
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #111;
+    border-bottom: 2px solid var(--red);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--red);
+}
+
+.version {
+    background: var(--red);
+    color: white;
+    padding: 9px 16px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* HERO */
+
+.hero {
+    padding: 75px 20px 60px;
+    text-align: center;
+    background:
+        radial-gradient(
+            ellipse at top,
+            rgba(255, 30, 30, 0.20),
+            transparent 65%
+        ),
+        #090909;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 52px);
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1::first-letter {
+    color: var(--red);
+}
+
+.hero > p {
+    color: var(--gray);
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+/* ACCOUNT */
+
+.account-box {
+    width: min(400px, 100%);
+    margin: auto;
+    padding: 25px;
+    background: var(--panel);
+    border: 1px solid #333;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(0,0,0,.4);
+}
+
+#accountStatus {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.login-btn,
+.logout-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    background: var(--red);
+    color: white;
+    transition: .25s;
+}
+
+.logout-btn {
+    margin-top: 10px;
+    background: #333;
+}
+
+.login-btn:hover {
+    background: var(--red-dark);
+    transform: translateY(-2px);
+}
+
+/* GAMES */
+
+.games-section {
+    padding: 55px 8%;
+}
+
+.games-section h2 {
+    font-size: 27px;
+    margin-bottom: 30px;
+    border-left: 5px solid var(--red);
+    padding-left: 14px;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.game-card {
+    position: relative;
+    overflow: hidden;
+    padding: 30px;
+    background: var(--panel);
+    border: 1px solid #292929;
+    border-radius: 14px;
+    transition: .3s;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--red);
+    box-shadow: 0 8px 25px rgba(255, 30, 30, .12);
+}
+
+.game-card.featured {
+    border: 1px solid var(--red);
+    background:
+        linear-gradient(
+            135deg,
+            #281010,
+            #151515 70%
+        );
+}
+
+.game-number {
+    color: var(--red);
+    font-size: 35px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.game-card h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.game-card p {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.game-card button,
+.support-section button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: var(--red);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.game-card button:hover,
+.support-section button:hover {
+    background: var(--red-dark);
+}
+
+.game-card .share-btn {
+    margin-top: 10px;
+    background: #292929;
+    border: 1px solid #444;
+}
+
+.game-card .share-btn:hover {
+    background: #383838;
+}
+
+/* SUPPORT */
+
+.support-section {
+    margin: 20px 8% 60px;
+    padding: 40px 25px;
+    text-align: center;
+    background: var(--panel);
+    border: 1px solid #333;
+    border-top: 3px solid var(--red);
+    border-radius: 14px;
+}
+
+.support-section h2 {
+    font-size: 27px;
+    margin-bottom: 18px;
+    color: var(--red);
+}
+
+.support-section p {
+    color: #ccc;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.support-section button {
+    max-width: 260px;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    background: #111;
+    border-top: 1px solid #292929;
+    text-align: center;
+}
+
+footer p {
+    color: #777;
+    font-size: 12px;
+    margin: 5px;
+    letter-spacing: 1px;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 0 5%;
+        height: 65px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .version {
+        font-size: 10px;
+        padding: 8px 10px;
+    }
+
+    .hero {
+        padding: 55px 18px 40px;
+    }
+
+    .games-section {
+        padding: 35px 5%;
+    }
+
+    .games-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .game-card {
+        padding: 25px;
+    }
+
+    .support-section {
+        margin: 15px 5% 40px;
+        padding: 30px 18px;
+    }
+}
+
+/* HIDDEN */
+
+[hidden] {
+    display: none !important;
+}
