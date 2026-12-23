@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101010">
+
+    <title>ASNA TOWER LAUNCHER</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span>ASNA</span> TOWER
+        </div>
+        <div class="version">LAUNCHER</div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h1>ASNA TOWER LAUNCHER</h1>
+            <p>One Launcher. All ASNA Tower Games.</p>
+
+            <div class="account-box">
+                <div id="accountStatus">
+                    Belum terhubung ke Roblox
+                </div>
+
+                <button id="loginBtn" class="login-btn">
+                    CONNECT ROBLOX
+                </button>
+
+                <button id="logoutBtn" class="logout-btn" hidden>
+                    LOGOUT
+                </button>
+            </div>
+        </section>
+
+        <section class="games-section">
+            <h2>PILIH GAME</h2>
+
+            <div class="games-grid">
+
+                <article class="game-card">
+                    <div class="game-number">01</div>
+                    <h3>ASNA TOWER</h3>
+                    <p>Official ASNA Tower</p>
+                    <button onclick="playGame('15963204401')">
+                        MAIN SEKARANG
+                    </button>
+                    <button class="share-btn"
+                        onclick="shareGame('15963204401')">
+                        SHARE GAME
+                    </button>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-number">02</div>
+                    <h3>ASNA TOWER 2</h3>
+                    <p>Second ASNA Tower</p>
+                    <button onclick="playGame('110529422047015')">
+                        MAIN SEKARANG
+                    </button>
+                    <button class="share-btn"
+                        onclick="shareGame('110529422047015')">
+                        SHARE GAME
+                    </button>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-number">03</div>
+                    <h3>ASNA TOWER 3</h3>
+                    <p>Third ASNA Tower</p>
+                    <button onclick="playGame('75451438784747')">
+                        MAIN SEKARANG
+                    </button>
+                    <button class="share-btn"
+                        onclick="shareGame('75451438784747')">
+                        SHARE GAME
+                    </button>
+                </article>
+
+                <article class="game-card featured">
+                    <div class="game-number">04</div>
+                    <h3>ASNA TOWER 4</h3>
+                    <p>Latest ASNA Tower</p>
+                    <button onclick="playGame('105989584342853')">
+                        MAIN SEKARANG
+                    </button>
+                    <button class="share-btn"
+                        onclick="shareGame('105989584342853')">
+                        SHARE GAME
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="support-section">
+            <h2>❤️ BANTU ADMIN</h2>
+
+            <p>
+                Bantu admin dengan cara share dan like
+                game Roblox tower kami!
+            </p>
+
+            <p>
+                Dukungan kalian sangat berarti
+                untuk perkembangan ASNA TOWER.
+            </p>
+
+            <button onclick="shareAllGames()">
+                SHARE SEMUA GAME
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 ASNA TOWER LAUNCHER</p>
+        <p>POWERED BY LUAHUB</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
